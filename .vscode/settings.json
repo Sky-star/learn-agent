@@ -1,0 +1,7 @@
+{
+	"cSpell.words": [
+		"DOTENV",
+		"Tavily"
+	],
+	"python.defaultInterpreterPath": "${workspaceFolder}/venv/Scripts/python.exe"
+}
